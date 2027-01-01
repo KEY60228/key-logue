@@ -1,7 +1,7 @@
 +++
 author = "KEY"
 title = "2025年の振り返りと2026年の目標"
-image = "/img/review2025/horse.png"
+image = "/img/review2025/snake.png"
 date = 2025-12-31
 description = "2025年を振り返っての感想戦。あと2026年の見通し。"
 tags = ["LookBack"]
@@ -10,15 +10,15 @@ archives = ["2025/12"]
 draft = false
 +++
 
-<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
-<script async src="https://iframely.net/embed.js"></script>
-
 恒例の振り返りと2026年の目標を書き残しておく。
 
 - [2024年の振り返りと2025年の目標](https://key-logue.com/post/review2024)
 - [2023年の振り返りと2024年の目標](https://key-logue.com/post/review2023)
 - [2022年の振り返りと2023年の目標](https://key-logue.com/post/review2022)
 - [2021年の振り返りと2022年の目標](https://key-logue.com/post/review2021)
+
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+<script async src="https://iframely.net/embed.js"></script>
 
 ---
 
@@ -67,7 +67,7 @@ UoPeopleに関してはまた別途記事を書く (多分)
 そんな中なんとか戦えてるのは本当に妻 (と組織~~とClaude CodeとDevin~~) のおかげで、頭が上がらない。
 
 おかげさまでちょっとした個人開発やちょっとしたOSSコントリビュートやdotfiles盆栽は細々と続けられていて、GitHubの草も引き続き埋めることが出来た。
-
+j
 {{<figure src="/img/review2025/github.png" alt="GitHubの草">}}
 
 ---

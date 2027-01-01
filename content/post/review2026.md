@@ -1,15 +1,16 @@
 +++
 author = "KEY"
 title = "2026年の振り返りと2027年の目標"
+image = "/img/review2026/horse.png"
 date = 2026-12-31
-description = "2026年を振り返っての感想戦。あと2027年の見通し。"
+description = "恒例の年間振り返り記事"
 tags = ["LookBack"]
 categories = ["Daily"]
 archives = ["2026/12"]
 draft = false
 +++
 
-恒例の振り返りと2027年の目標を書き残しておく。
+気がつけば6年目、でもいつもギリギリ、今年を振り返る & 来年の目標を立てる。
 
 - [2025年の振り返りと2026年の目標](https://key-logue.com/post/review2025)
 - [2024年の振り返りと2025年の目標](https://key-logue.com/post/review2024)
@@ -17,36 +18,62 @@ draft = false
 - [2022年の振り返りと2023年の目標](https://key-logue.com/post/review2022)
 - [2021年の振り返りと2022年の目標](https://key-logue.com/post/review2021)
 
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+<script async src="https://iframely.net/embed.js"></script>
+
 ---
 
 ## Summary
 
 ### 仕事
 
-引き続き、AI Shiftで開発責任者をやっていた一年。
+引き続き AI Shift で AI Worker Platform の開発責任者。
 
-手を動かす方だと、GKEにOpen Cluster Management (OCM) を入れてマルチクラスタを管理できるようにしたり、Datadogのログを整えたり、Platform寄りのことを書いたり喋ったりすることが多かった。
+上半期は基盤整え系タスク、下半期は脆弱性対応 & 新規プロダクト開発に追われた一年。
 
-【✍️1・2 仕事はどんな一年だったか。一番の手応えや、しんどかったことを1〜3文で】
+プロダクトメンバーは新卒含めて4人も増えて、チームとしての成熟度がかなり上がった気がする。
 
-### OSS・個人開発
+正直上半期はビジネス・プロダクトが難しすぎて個人的に停滞感あったけど、下半期からスタートした新規プロダクトは割とオーナーシップ持ってハンドル出来てるからすごく充実感がある、来年絶対成功させたいな〜〜
 
-今年は外のリポジトリに出したPRが9本mergeされた。
+技術領域としては去年に引き続きインフラレイヤーが多くて、Ingress から Gateway API に移行したり Argo Rollout で Blue Green Deploy やったり HCP Terraform の IaC 化やったり OCI (Oracle Cloud Infrastructure) を触ったり OCM (Open Cluster Management) とか Crossplane の検証やったり…
 
-- [Homebrew/brew](https://github.com/Homebrew/brew/pull/22408)
-- [open-cluster-management-io/lab](https://github.com/open-cluster-management-io/lab/pulls?q=is%3Apr+author%3AKEY60228) (4本)
-- [terraform-linters/tflint](https://github.com/terraform-linters/tflint/pulls?q=is%3Apr+author%3AKEY60228) (2本)
-- [DataDog/helm-charts](https://github.com/DataDog/helm-charts/pull/2982)
-- [kubernetes-sigs/contributor-playground](https://github.com/kubernetes-sigs/contributor-playground/pull/2861)
+AI の勃興でソフトウェアエンジニアとしてバリューをどう出すか難しくなってきてるな〜〜とはご多分に漏れず感じるものの、AI がなかったらここまでいろんなタスクこなせなかっただろうな〜〜とも思い…まあソフトウェアエンジニアとしての知見はまたこの一年で結構深めることが出来たんじゃないかなあ…
 
-自分のリポジトリだと、新しく作ったのはこのあたり。
+来年も組織的・ビジネス的な成長を通じて個人成長に繋げていけたら良いな〜〜
 
-- [tmux-send-keys.nvim](https://github.com/KEY60228/tmux-send-keys.nvim): Neovimから隣のtmux paneにテキストを送るプラグイン
-- [linear-poker](https://github.com/KEY60228/linear-poker): LinearのProjectに紐づけて非同期でやるプランニングポーカー
-- [helm-chart-best-practices](https://github.com/KEY60228/helm-chart-best-practices): Helm Chartをレビュー・生成するClaude Code / Codex用のSkill
-- [awesome-tech-blogs-ja](https://github.com/KEY60228/awesome-tech-blogs-ja): 日本企業のテックブログまとめ
+### 個人開発とか OSS とか Certification とか趣味としてのおうちネットワークとか
 
-GitHubの草も引き続き埋めることが出来た。12/28時点で4,098 contributions。
+今年もほそぼそとしたものを作って、こまごまとした Contribute をして、年末駆け込みで KCNA (Kubernetes and Cloud Native Associate) の Certification を取った。
+
+詳細はまあ後述。
+
+あと昔からやってみたいな〜〜と思っていたおうちネットワーク (？) をやってみた。
+
+元々 NURO の ONU 兼 Router の NSD-G1000T で全然ユースケースとしては間に合っていたので完全趣味として。
+
+<blockquote class="twitter-tweet" data-theme="dark"><p lang="ja" dir="ltr">My New Gear
+おうちネットワークをやるぞ https://t.co/tbCG9B5hxI</p>&mdash; KEY (@key60228) <a href="https://x.com/key60228/status/2038781385700422036?ref_src=twsrc%5Etfw">March 31, 2026</a></blockquote>
+<script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+メルカリで YAMAHA のルーターを、Amazon で NETGEAR の Switch と Access Point を買って VLAN の設定して、GMKtec の mini PC を買って tailscale subnet router として立てて…出来たのが以下の構成。(グレーのものはまだ未整備)
+
+{{<figure src="/img/review2026/network.png" alt="おうちネットワーク">}}
+
+盆栽感覚だけど結構実用的に出来たんじゃないかな〜〜と結構満足感がある。
+
+来年は Rasberry Pi とかで簡易 Kubernetes クラスタ立てて公開したいな〜〜特に使い道は考えてないんだけどね。
+
+### その他
+
+子供が保育園に入って妻が仕事に復帰した。
+
+保育園入ったら可処分時間増えるかな〜〜と思ってたけど全くそんなことはなく…
+
+月に1回は体調を崩して預けられないし、ちょくちょくお迎えいかねばだしでなんなら可処分時間減ったかも？？って感じだったな〜〜
+
+まあそんな中でも妻 (やチームメンバーや AI 様々) のおかげで今年も GitHub の草は完走。
+
+{{<figure src="/img/review2026/github.png" alt="GitHubの草">}}
 
 ---
 
@@ -54,43 +81,69 @@ GitHubの草も引き続き埋めることが出来た。12/28時点で4,098 con
 
 ### [🌕 Moon Shot] 事業を成功させる！その立役者になる！
 
-【✍️5 据え置きの目標なので一言だけ】
+上向いて来ているな〜〜とは思うけどまあこれはまだまだこれから。
 
 ### [🏠 Roof Shot] チームメンバーが気持ち良く開発できる環境を作る
 
-「SREのプラクティスみたいなのを色々試してみたい」って書いてた方は、Datadogのログレベルを整えたり、HCP Terraformのインシデントをきっかけにキーのローテーション手順やBCPのことを考えたり。
+ガムシャラに機能開発していた頃に比べたらかなり整備された気がする。
+
+PAM とか Datadog とか HCP Terraform、GitHub Repository の Terraform 管理化等々…
+
+新規プロダクトの開発ではこれまでの開発の反省を活かした運用が出来ている気がしているので、今のところ良い感じ。
 
 ### [🏠 Roof Shot] 運動習慣を身につける
 
-去年の12月に走り始めて、年が明けてからも続けられた。5月の香港でも走った。
+去年の12月から走り始めて、なんとか最低週一で一年間走り続けることが出来た。
+
+結構楽しくやれていて、広島、香港、ハワイ等々旅行先でもランニングした。
+
+{{<figure src="/img/review2026/run.jpg" alt="Nike Run 2026">}}
+
+来年は 400-500km くらい走りたいな〜〜
 
 ### [🏠 Roof Shot] 英語力向上！
 
-OCMの記事の英語版を出して、dev.toデビューした。
+Duolingo やってみたり ChatGPT 相手にリスニングしてみたりはしてみたものの、特別向上を実感する機会はなかったな〜〜
 
-- [Gotchas When Setting Up Open Cluster Management (OCM) on GKE](https://dev.to/key60228/gotchas-when-setting-up-open-cluster-management-ocm-on-gke-5f69)
+リーディング・ライティングはまあそこまで障害ないとは思っているので、引き続きリスニング・スピーキングは向上させていきたい次第。
 
-あとは海外のOSSに英語でIssueやPRを出したり。
+とはいえ目標曖昧だとやっぱり続かないので、IELTS なりなんなり受けてみよう…かな… (去年も言ってたな)
 
 ### [🏠 Roof Shot] 技術記事を定期的に書く
 
-Zennに5本、dev.toに英語版を1本。
+Zenn 5本。
 
-2月の次が9月まで空いちゃったので「少なくとも隔月」には届かなかったけど、9月以降で4本書けた。
-
-Zennの振り返りレポートによると、今年のLikesは64 (12/23時点)。一番多かったのはHCP Terraformの記事の28で、次がPlatform Engineering Kaigiの登壇資料まとめの20。
+2月に書いた後は9月まで空いちゃったので、もう少しコンスタントに書いても良かったな〜〜
 
 ### [余力あれば…] OSSコア部へのコントリビュート！
 
-「ドキュメントとか翻訳以外のロジック部」っていう元々の定義で言うと、Homebrewのコマンドラインパーサーの修正や、OCMのfleetconfig-controllerの修正、DatadogのHelm Chartへの機能追加あたりが当てはまる。
+これは結構当社比では実現できた気がするな〜〜
+
+OCM (Open Cluster Management)、Homebrew、Datadog Chart 等々に PR 出して merge された。
+
+この辺はやっぱり Coding Agent のおかげて実現しやすくなった気がする、とはいえ slop にはならないよう気をつけながら PR を出していきたい次第。
+
+<div class="iframely-embed"><div class="iframely-responsive" style="height: 140px; padding-bottom: 0;"><a href="https://github.com/Homebrew/brew/pull/22408" data-iframely-url="//iframely.net/yftY9oHP?card=small&theme=dark"></a></div></div>
+
+<div class="iframely-embed"><div class="iframely-responsive" style="height: 140px; padding-bottom: 0;"><a href="https://github.com/open-cluster-management-io/lab/pull/247" data-iframely-url="//iframely.net/DphqLwZa?card=small&theme=dark"></a></div></div>
+
+<div class="iframely-embed"><div class="iframely-responsive" style="height: 140px; padding-bottom: 0;"><a href="https://github.com/DataDog/helm-charts/pull/2982" data-iframely-url="//iframely.net/3W796zL1?card=small&theme=dark"></a></div></div>
+
+出したは良いものの全然 merge されないものもいくつか…
+
+<div class="iframely-embed"><div class="iframely-responsive" style="height: 140px; padding-bottom: 0;"><a href="https://github.com/google/go-containerregistry/pull/2442" data-iframely-url="//iframely.net/m7NBmqa2?card=small&theme=dark"></a></div></div>
+
+<div class="iframely-embed"><div class="iframely-responsive" style="height: 140px; padding-bottom: 0;"><a href="https://github.com/DataDog/helm-charts/pull/3068" data-iframely-url="//iframely.net/ciVdNrP9?card=small&theme=dark"></a></div></div>
 
 ### [余力あれば…] CfPのあるイベントで登壇する！
 
-CloudNative Days Winter 2026でLTした！
+CloudNative Days Winter 2026 で LT 登壇！
 
-GopherCon Japan 2027にも2件プロポーザルを出したけど、こちらは2件とも不採択。
+LT だし、配信 / アーカイブなしだったのでまあ気楽なものではあったけど、一応達成は達成と言うことで…
 
-去年は「CfP出してすらない 😇」だったので、出すところまではいけた。
+<div class="iframely-embed"><div class="iframely-responsive" style="padding-bottom: 52.5%; padding-top: 120px;"><a href="https://cloudnativedays.jp/cndw2026/talks/3294" data-iframely-url="//iframely.net/KDJIB4xz?theme=dark"></a></div></div>
+
+GohperCon Japan 2027 にもプロポーザル出してみたけどこちらは不採択。
 
 ---
 
